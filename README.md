@@ -2,10 +2,8 @@
 
 ## Structure
 - `HMM_Activity_Recognition.ipynb` — full pipeline: load, window, extract features, train HMM (Baum-Welch), decode (Viterbi), evaluate.
-- `data_raw/` — training session raw exports, `data_raw/<activity>/clip_XX/`.
-- `data_test/` — **genuinely unseen** test session (separate recording day/time), `data_test/<activity>/clip_01/`.
 - `data_processed/` — cleaned, merged, labelled CSVs per training clip, for the GitHub repo dataset folder.
-- `*.png` — exported figures.
+
 
 ## Final training dataset (all rubric minimums met)
 | Activity | Clips | Total duration |
