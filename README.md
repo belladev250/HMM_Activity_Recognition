@@ -29,7 +29,3 @@ Overall accuracy: **50.0%** — notably lower than an earlier placeholder split 
 
 **Key finding:** every unseen "walking" window was misclassified as "jumping" — the model did not generalize well to this activity, likely due to differences in phone position/pace between the training and test sessions. This gap between same-session and truly-unseen performance is itself an important result to discuss (see notebook Section 11 — Analysis & Reflection).
 
-## Still needed
-- Write the 4-5 page report (background, methodology, results, discussion) using the numbers above.
-- Fill and export the linked assignment template as PDF.
-- Push notebook + `data_processed/` + report PDF to a GitHub repo.
